@@ -2,6 +2,14 @@
 
 This project was built with [Lovable](https://lovable.dev).
 
+## Try Ledgerly
+
+**App link:** [Open Ledgerly](https://pocket-ledger-radar.lovable.app)
+
+Open the link in your browser—no installation needed. Create an account, sign in, and upload bank statements to explore your spending reports and savings tips. The home page includes a short walkthrough.
+
+Publication was requested on December 15, 2026. If the link is not available yet, try again after deployment completes.
+
 ## Build with Lovable
 
 Open your project in the [Lovable editor](https://lovable.dev) and keep building.
